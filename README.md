@@ -21,7 +21,9 @@ The rules allow classical machine learning only: no neural networks, no pre-trai
 | Public leaderboard | 0.98365 |
 | **Private leaderboard** | **0.98438** |
 
-This tied for **2nd place** on the private leaderboard with seven other participants, behind a best score of 0.98463. The leaderboard counted for 60% of the final grade. The rest came from a jury assessment of the notebook, and I did not finish among the overall prize winners.
+This tied for 2nd place on the private leaderboard with seven other participants, behind a best score of 0.98463.
+
+**This is not the final hackathon ranking.** The leaderboard counted for 60% of the grade, and the rest came from a jury assessment of the notebook. I did not win a prize in the final ranking.
 
 ## Approach
 
